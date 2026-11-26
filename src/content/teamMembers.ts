@@ -218,14 +218,6 @@ export const teamMembers: TeamMember[] = [
     linkedin: "https://www.linkedin.com/in/pietro-lepori/",
   },
   {
-    name: "Rocco Amico",
-    role: "Member",
-    university: "UniMi (University of Milan)",
-    tags: ["misc", "osint"],
-    username: "[kuom]",
-    github: "https://github.com/ohkuom"
-  },
-  {
     name: "Vincenzo",
     role: "Member",
     university: ". . .",
